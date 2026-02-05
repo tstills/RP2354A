@@ -6049,12 +6049,6 @@
 		(uuid "c2e405d3-bb6c-4fc2-a611-54bd2ecd9703")
 	)
 	(junction
-		(at 232.41 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "030794d3-f6aa-4460-8ed6-3fa430811a60")
-	)
-	(junction
 		(at 256.54 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6886,16 +6880,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 124.46) (xy 232.41 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29e9d897-a8d8-4e1b-b9da-353e7ba67a61")
-	)
-	(wire
-		(pts
 			(xy 373.38 158.75) (xy 383.54 158.75)
 		)
 		(stroke
@@ -7393,16 +7377,6 @@
 			(type default)
 		)
 		(uuid "5fe30261-742d-4089-8adc-8e6cc8089854")
-	)
-	(wire
-		(pts
-			(xy 232.41 134.62) (xy 232.41 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63897b04-4825-47bb-9e9f-5abbc24f3f4b")
 	)
 	(wire
 		(pts
@@ -12207,159 +12181,6 @@
 			(project "Untitled"
 				(path "/685a09c7-ec23-446a-bd78-6075e73c1cb3"
 					(reference "#PWR040")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 232.41 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "53a3e903-6565-4f2d-a0a6-43c3bd80697b")
-		(property "Reference" "#PWR010"
-			(at 232.41 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 232.41 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 232.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1a4679b8-8621-4427-8570-b3939752c7cf")
-		)
-		(instances
-			(project "RP2354A"
-				(path "/685a09c7-ec23-446a-bd78-6075e73c1cb3"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Global-Symbols:Resistor")
-		(at 232.41 129.54 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5846f172-973c-4bed-b988-62343041ace2")
-		(property "Reference" "R6"
-			(at 236.474 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0"
-			(at 233.934 130.556 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 232.41 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 232.41 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 232.41 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Unit Price" "$0.003"
-			(at 232.41 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Unit Cost" ""
-			(at 232.41 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "dd756d91-7c61-4019-a5f7-32cd9eda5ac1")
-		)
-		(pin "1"
-			(uuid "e7cda383-29d8-4539-bc30-02043febbf13")
-		)
-		(instances
-			(project "RP2354A"
-				(path "/685a09c7-ec23-446a-bd78-6075e73c1cb3"
-					(reference "R6")
 					(unit 1)
 				)
 			)

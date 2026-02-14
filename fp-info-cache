@@ -1,4 +1,4 @@
-27081752825685118
+27088835979543023
 Battery
 BatteryClip_Keystone_54_D16-19mm
 Battery clip for batteries with a diameter between 16-19 mm: https://www.keyelco.com/product.cfm/product_id/826
@@ -62916,6 +62916,13 @@ LM3281YFQR
 6
 6
 Global-Footprints
+MCP1603T-330I_OS
+
+MCP1603T-330I/OS 
+0
+5
+5
+Global-Footprints
 Mounting Hole
 Mounting hole, Befestigungsbohrung, 2,7mm, No Annular, Kein Restring,
 Mounting hole, Befestigungsbohrung, 2,7mm, No Annular, Kein Restring,
@@ -62936,6 +62943,13 @@ Pi Pico Socket
 0
 40
 40
+Global-Footprints
+RP2354A
+
+RP2040 
+0
+57
+57
 Global-Footprints
 Raspberrry Pi Hat Connector
 Through hole straight pin header, 2x20, 2.54mm pitch, double rows
@@ -62975,6 +62989,20 @@ Global-Footprints
 Schottky Diode
 SOD-123F
 Schottky Diode
+0
+2
+2
+Global-Footprints
+TPS61200DRCR
+
+
+0
+15
+15
+Global-Footprints
+TVS Diode
+
+SMBJ5.0A-13-F 
 0
 2
 2

@@ -3475,7 +3475,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
+			(property "Footprint" "Global-Footprints:RP2354A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -16999,7 +16999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
+		(property "Footprint" "Global-Footprints:RP2354A"
 			(at 125.73 165.1 0)
 			(effects
 				(font

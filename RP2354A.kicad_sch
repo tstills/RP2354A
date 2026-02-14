@@ -4848,35 +4848,51 @@
 			(embedded_fonts no)
 		)
 		(symbol "Global-Symbols:TVS Diode"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
-				(offset 1.016)
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "D1"
-				(at -1.27 2.286 90)
+			(property "Reference" "CR"
+				(at 5.08 4.445 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
-					(justify left)
+					(hide yes)
 				)
 			)
 			(property "Value" "TVS Diode"
-				(at 0.7621 2.286 90)
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "Global-Footprints:TVS Diode"
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
-					(justify left)
+					(hide yes)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds19002.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -4885,7 +4901,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1768393313202&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Ftpd1e05u06"
+			(property "Manufacturer" "Diodes Inc"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4894,7 +4910,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Transient Voltage Suppressor"
+			(property "Mfg Part Num" "SMBJ5.0A-13-F"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4903,7 +4919,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "TI"
+			(property "Digi-Key Part Num" "SMBJ5.0A-FDICT-ND"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4912,7 +4928,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mfg Part Num" "TPD1E05U06DPYR"
+			(property "Unit Price" "$0.08400"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4921,7 +4937,7 @@
 					(hide yes)
 				)
 			)
-			(property "Digi-Key Part Num" "296-39341-1-ND"
+			(property "ki_keywords" "SMBJ5.0A-13-F"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4930,76 +4946,122 @@
 					(hide yes)
 				)
 			)
-			(property "Unit Price" "$0.08300"
+			(property "ki_fp_filters" "SMB_DIO SMB_DIO-M SMB_DIO-L"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(hide yes)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TVS Diode_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
 				)
 			)
 			(symbol "TVS Diode_1_1"
-				(pin passive line
-					(at -3.81 0 0)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.4798 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.905) (xy 3.81 -1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.905) (xy 6.35 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 3.81 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 -1.905) (xy 6.35 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
 					(length 2.54)
-					(name "K"
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5014,10 +5076,114 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 3.81 0 180)
+			)
+			(symbol "TVS Diode_1_2"
+				(polyline
+					(pts
+						(xy -1.905 3.81) (xy 1.905 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy -1.905 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy 0 7.62)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 6.35) (xy -1.905 6.35)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 3.81) (xy 0 6.35)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 10.16 270)
 					(length 2.54)
-					(name "A"
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 90)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8640,7 +8806,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 64.77) (xy 285.75 67.31)
+			(xy 285.75 67.31) (xy 285.75 69.85)
 		)
 		(stroke
 			(width 0)
@@ -15332,7 +15498,7 @@
 	)
 	(symbol
 		(lib_id "Global-Symbols:TVS Diode")
-		(at 285.75 60.96 270)
+		(at 285.75 67.31 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15340,25 +15506,25 @@
 		(dnp no)
 		(uuid "a15d2348-6b5d-499f-8530-1ad6059902b3")
 		(property "Reference" "D1"
-			(at 288.036 59.69 90)
+			(at 286.512 67.3101 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "TVS Diode"
-			(at 288.036 61.7221 90)
+			(at 286.512 65.278 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 285.75 60.96 0)
+		(property "Footprint" "Global-Footprints:TVS Diode"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15366,8 +15532,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1768393313202&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Ftpd1e05u06"
-			(at 285.75 60.96 0)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds19002.pdf"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15376,7 +15542,7 @@
 			)
 		)
 		(property "Description" "Transient Voltage Suppressor"
-			(at 285.75 60.96 0)
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15384,8 +15550,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TI"
-			(at 285.75 60.96 0)
+		(property "Manufacturer" "Diodes Inc"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15393,8 +15559,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mfg Part Num" "TPD1E05U06DPYR"
-			(at 285.75 60.96 0)
+		(property "Mfg Part Num" "SMBJ5.0A-13-F"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15402,8 +15568,8 @@
 				(hide yes)
 			)
 		)
-		(property "Digi-Key Part Num" "296-39341-1-ND"
-			(at 285.75 60.96 0)
+		(property "Digi-Key Part Num" "SMBJ5.0A-FDICT-ND"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15411,8 +15577,8 @@
 				(hide yes)
 			)
 		)
-		(property "Unit Price" "$0.08300"
-			(at 285.75 60.96 0)
+		(property "Unit Price" "$0.08400"
+			(at 285.75 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15427,7 +15593,7 @@
 			(uuid "fdf457c0-608e-4373-a9a9-239196a4c7a7")
 		)
 		(instances
-			(project ""
+			(project "RP2354A"
 				(path "/685a09c7-ec23-446a-bd78-6075e73c1cb3"
 					(reference "D1")
 					(unit 1)
@@ -16644,7 +16810,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 285.75 67.31 0)
+		(at 285.75 69.85 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16653,7 +16819,7 @@
 		(dnp no)
 		(uuid "dec13782-f141-4a1c-bfc9-80e504202290")
 		(property "Reference" "#PWR01"
-			(at 285.75 73.66 0)
+			(at 285.75 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16662,7 +16828,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 285.75 71.12 0)
+			(at 285.75 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16670,7 +16836,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 67.31 0)
+			(at 285.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16679,7 +16845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 67.31 0)
+			(at 285.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16688,7 +16854,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 285.75 67.31 0)
+			(at 285.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
